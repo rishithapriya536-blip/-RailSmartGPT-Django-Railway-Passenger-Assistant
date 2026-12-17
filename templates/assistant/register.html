@@ -1,0 +1,1 @@
+{% extends 'assistant/base.html' %}{% block content %}<div class="auth"><h2>Create account</h2><form method="post">{% csrf_token %}{{form.as_p}}<button class="btn btn-primary w-100">Register</button></form><a href="{% url 'login' %}">Already registered? Login</a></div>{% endblock %}
